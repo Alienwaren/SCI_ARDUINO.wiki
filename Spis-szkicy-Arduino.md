@@ -8,4 +8,6 @@
 6. [I2C_SCANNER.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/Sensor%20DHT11/I2C_SCANNER/I2C_SCANNER.ino) - szkic skanujący magistralę I2C w poszukiwaniu urządzeń korzystających z tej magistrali, a następnie wypisujący adresy sprzętowe tych urządzeń.
 7. [LCD_HELLO.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/Sensor%20DHT11/LCD%20HELLO/LCD_HELLo/LCD_HELLo.ino) - szkic testujący wyświetlacz tekstowy 16x2 na magistrali I2C.
 8. [ledish_sensor.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/Sensor%20DHT11/ledish_sensor/ledish_sensor.ino) - szkic odczytujący temperature z sensora DHT11 i zapalający odpowiedni LED.
-9. [Alarm.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/Ultrad%C5%BAwi%C4%99k/Alarm/Alarm.ino) - szkic implementujący primitywny alarm w oparciu o ultradźwiękowy sensor HC-SR04 i głośniczek piezo.
+9. [Annoy-o-tron-better.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/Ultrad%C5%BAwi%C4%99k/Annoy-o-tron-better/Annoy-o-tron-better.ino) - prosty, ulepszony szkic alarmu w oparciu o sensor ultradźwiękowy HC-SR04 i głośnik piezo.
+10. [555TimerTest.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/_555TimerTest/_555TimerTest.ino) - prosty szkic testujący możliwości Arduino przy pomocy układu scalonego NE555.
+11. [photoresistor.ino](https://github.com/Alienwaren/SCI_ARDUINO/blob/master/Sketch/photoresistor/photoresistor.ino) - szkic do odczytu fotorezystora i zapalania lampki na 220V podłączonej do przekaźnika.
